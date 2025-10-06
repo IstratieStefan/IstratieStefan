@@ -1,19 +1,46 @@
-# Hi, i'm Stefan Istratie
+# 👋 Hi, I’m Ștefan Istratie  
 
-#### Student passionate about Coding and Hardware
+🎓 High school student at **Colegiul Național de Informatică “Grigore Moisil” Brașov**  
+🤖 Robotics & embedded systems enthusiast | 🎸 Guitarist  
 
-![Hackatime](https://github-readme-stats.hackclub.dev/api/wakatime?username=1685&api_domain=hackatime.hackclub.com&theme=dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
+---
 
-## Ways to contact me 🤝
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:istratie.stefan.work@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C8%99tefan-istratie-64a264267/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/istratie.stefan/)
+## 🧩 About Me
+I’m passionate about **building complete systems** — from PCB design and firmware to desktop, mobile, and web interfaces.  
+Over the past few years I’ve developed several hardware–software projects that merge design, engineering, and AI.
 
-## Tech Stack
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+- 🦾 **ARC (All-in-one Remote Console)** — Linux-powered handheld terminal for RF/NFC/GSM hacking and field testing.  
+  - Custom 4-layer PCB (Raspberry Pi Zero 2 W, RP2040 keyboard, LoRa, GSM, NFC, audio).  
+  - Custom Pygame UI, FastAPI dashboard, and modular Python toolchain.  
+  - Features: WiFi/Bluetooth/NFC/RF tools, media player, and game launcher.  
+  - [🔗 arc.istratiestefan.com](https://arc.istratiestefan.com)
+
+- 🧠 **Marcel** — humanoid robot and smart home assistant.  
+  - Designed mechanical and electronic systems from scratch in Fusion 360.  
+  - Includes facial recognition, motion tracking, and speech interaction.
+
+- 🛠️ **Omnicut** — modular CNC cutting system.  
+  - Multi-tool head system (laser, milling, knife).  
+  - Full control app with live visualization and modular firmware.
+
+- 🅿️ **ParkFlow** — smart parking system with LoRa communication.  
+  - Hardware node + React dashboard.  
+  - 🏆 Accenture Special Award, DPIT 2023 | 🥈 Arena Urșilor 2023  
+
+---
+
+## 🧠 Currently Working On
+- Finalizing **ARC v2** — improved hardware layout, faster boot, new FastAPI backend.  
+- Building my **homelab**: multi-node Proxmox cluster, OpenMediaVault + Docker stacks.  
+- Expanding **ARC Desktop Environment** with new modules (WiFi, Bluetooth, NFC, RF, Music, Games).  
+
+---
+
+## 🌐 Find Me Online
+- 🌎 [Website](https://istratiestefan.com)  
+- ✉️ [Contact me](mailto:contact@istratiestefan.com)
+
+---
+
+### ✨ “Engineering is just applied imagination.”  
+Thanks for visiting — feel free to check out my repositories and follow my progress!
